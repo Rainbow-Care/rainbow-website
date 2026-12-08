@@ -4,7 +4,7 @@ import cx from 'classnames';
 const links = [
   { link: 'home', display: 'Home' },
   { link: 'gallery', display: 'Gallery' },
-  { link: 'contact_us', display: 'Contact Us' },
+  // { link: 'contact_us', display: 'Contact Us' },
 ];
 
 const TEXT = `Rainbow day care centre. All rights reserved ${new Date().getFullYear()}`;

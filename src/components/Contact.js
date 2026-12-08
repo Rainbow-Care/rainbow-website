@@ -5,7 +5,7 @@ import Button from './Button';
 import { useState } from 'react';
 
 const DETAILS =
-  "Get in touch with our team for personalized assistance. Whether you have a question, or want to discuss your specific needs, we're here to help. Share your contact information, and we'll be in touch soon to provide the support you need.";
+  `Get in touch with our team for personalized assistance. Whether you have a question, or want to discuss your specific needs, we're here to help. Share your contact information, and we'll be in touch soon to provide the support you need. You can directly call us at <strong>9850886575</strong> or <strong>8600334808</strong>`;
 const RECEPIENT_MAIL = 'rainbow.cfare@gmail.com';
 
 const Contact = ({ className }) => {
@@ -32,8 +32,8 @@ const Contact = ({ className }) => {
               Connect with Us for{' '}
               <span className='text-primary'>Personalized Support</span>
             </h2>
-            <p className='text-left  md:max-w-[60ch]'>{DETAILS}</p>
-          </div>
+           
+          <p className='text-left  md:max-w-[60ch]' dangerouslySetInnerHTML={{ __html: DETAILS }} /></div>
 
           {/* Right half */}
           <div className='flex flex-col w-full  gap-4'>
